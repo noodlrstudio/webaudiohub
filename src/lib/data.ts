@@ -173,6 +173,15 @@ export const sites: Site[] = [
       'Full music studio in the browser, with a community of shared tracks and presets.',
   },
   {
+    id: 'pocket-jingle',
+    name: 'Pocket Jingle',
+    url: 'https://www.blackravenai.com/apps/circuit-quest/pocket-jingle/',
+    category: 'playful',
+    tags: ['education', 'composition', 'sharing'],
+    description:
+      'Write a six-note tune, change one note and challenge a friend to spot the difference by ear. Save the melody as a WAV, MIDI file or Arduino sketch.',
+  },
+  {
     id: 'patatap',
     name: 'Patatap',
     url: 'https://patatap.com',
